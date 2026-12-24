@@ -1,0 +1,17 @@
+{
+  "name": "worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4",
+    "wrangler": "^4.171.0"
+  },
+  "dependencies": {
+    "@cloudflare/vite-plugin": "^1.72.2"
+  }
+}
